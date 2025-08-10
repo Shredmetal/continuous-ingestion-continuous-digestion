@@ -1,0 +1,38 @@
+recipe:
+  name: "Coca-Cola Zero Sugar (Drink Module)"
+  module_type: "drink"
+  servings: 5
+  total_prep_time_minutes: 0
+  equipment_required: []
+  ingredients:
+    - name: "Coca-Cola Zero Sugar"
+      link: "https://www.ocado.com/products/coca-cola-zero-sugar/610561011"
+      package_units: 6
+      unit_volume_ml: 375
+      package_price_gbp: 3.50
+      units_per_serving: 1
+      units_needed_total: 5
+      packages_to_buy: 1
+      expected_units_leftover: 1
+      nutrition_per_unit:
+        calories_kcal: 0
+        protein_g: 0
+        fat_g: 0
+        carbs_g: 0
+  total_cost_gbp: 3.50
+  cost_per_serving_gbp: 0.70
+  total_nutrition_per_batch:
+    calories_kcal: 0
+    protein_g: 0
+    fat_g: 0
+    carbs_g: 0
+  nutrition_per_serving:
+    calories_kcal: 0
+    protein_g: 0
+    fat_g: 0
+    carbs_g: 0
+  instructions:
+    - "Chill and allocate 1 bottle per lunchbox; keep 1 spare for carryover."
+  storage:
+    ambient_days: 180
+    notes: "Best served chilled."

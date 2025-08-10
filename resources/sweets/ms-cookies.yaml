@@ -1,0 +1,49 @@
+recipe:
+  name: "M&S Cookies (Sweet Module)"
+  module_type: "sweet"
+  servings: 5
+  total_prep_time_minutes: 0
+  equipment_required: []
+  ingredients:
+    - name: "M&S Cookies (choose variety)"
+      url_options:
+        - name: "Belgian White Chocolate Chunk"
+          link: "https://www.ocado.com/products/m-s-belgian-white-chocolate-chunk-cookies/514621011"
+        - name: "Sicilian Lemon & White Chocolate"
+          link: "https://www.ocado.com/products/m-s-sicilian-lemon-white-chocolate-cookies/514984011"
+        - name: "Stem Ginger"
+          link: "https://www.ocado.com/products/m-s-stem-ginger-cookies/514612011"
+        - name: "Pistachio & Almond"
+          link: "https://www.ocado.com/products/m-s-pistachio-almond-cookies/514620011"
+        - name: "All Butter Chocolate Chunk & Hazelnut"
+          link: "https://www.ocado.com/products/m-s-all-butter-chocolate-chunk-hazelnut-cookies/505407011"
+      package_units: 8
+      package_size_g_estimate: 360
+      package_price_gbp: 2.50
+      units_per_serving: 2
+      units_needed_total: 10
+      packages_to_buy: 2
+      expected_units_leftover: 6
+      # Typical M&S large cookie nutrition per cookie (~45g each).
+      nutrition_per_unit:
+        calories_kcal: 220
+        protein_g: 2.6
+        fat_g: 11.0
+        carbs_g: 27.0
+  total_cost_gbp: 5.00
+  cost_per_serving_gbp: 1.00
+  total_nutrition_per_batch:
+    calories_kcal: 2200
+    protein_g: 26.0
+    fat_g: 110.0
+    carbs_g: 270.0
+  nutrition_per_serving:
+    calories_kcal: 440
+    protein_g: 5.2
+    fat_g: 22.0
+    carbs_g: 54.0
+  instructions:
+    - "Allocate 2 cookies per lunchbox; keep remaining cookies sealed as rolling stock."
+  storage:
+    ambient_days: 7
+    notes: "Store in original packaging or airtight tub to maintain texture."

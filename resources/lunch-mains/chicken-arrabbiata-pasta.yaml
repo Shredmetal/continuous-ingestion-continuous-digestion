@@ -1,0 +1,86 @@
+recipe:
+  name: "La Molisana Chicken Arrabbiata with Cherry Tomatoes"
+  module_type: "main"
+  servings: 5
+  total_prep_time_minutes: 35
+  equipment_required:
+    - large_saucepan
+    - colander
+    - chopping_board
+    - chef_knife
+    - kitchen_scale
+    - wooden_spoon
+    - storage_containers (x5)
+    - sous vide system nice to have for chicken
+  ingredients:
+    - name: "La Molisana Pasta (choose Penne, Fusilli, or Farfalle)"
+      url_options:
+        - name: "Penne Rigate No.20"
+          link: "https://www.ocado.com/products/la-molisana-penne-rigate-pasta-no-20/629890011"
+        - name: "Fusilli No.28"
+          link: "https://www.ocado.com/products/la-molisana-fusilli-pasta-no-28/629889011"
+        - name: "Farfalle Rigate No.66"
+          link: "https://www.ocado.com/products/la-molisana-farfalle-rigate-striped-pasta-no-66/629888011"
+      package_size_g: 500
+      package_price_gbp: 2.00
+      quantity_used_g: 500
+      nutrition_per_100g_raw:
+        calories_kcal: 350
+        protein_g: 12
+        fat_g: 1.5
+        carbs_g: 72
+    - name: "M&S Oakham Gold Chicken Thigh Fillets"
+      link: "https://www.ocado.com/products/m-s-oakham-gold-chicken-thigh-fillets/594547011"
+      package_size_g: 1000
+      package_price_gbp: 10.00
+      quantity_used_g: 1000
+      nutrition_per_100g_raw:
+        calories_kcal: 152
+        protein_g: 17.6
+        fat_g: 9.0
+        carbs_g: 0
+    - name: "M&S Cherry Tomatoes"
+      link: "https://www.ocado.com/products/m-s-cherry-tomatoes/517743011"
+      package_size_g: 350
+      package_price_gbp: 1.20
+      quantity_used_g: 350
+      nutrition_per_100g_raw:
+        calories_kcal: 18
+        protein_g: 0.9
+        fat_g: 0.2
+        carbs_g: 3.9
+    - name: "Mutti Tomato Chilli Arrabbiata Sauce (No Added Sugar)"
+      link: "https://www.ocado.com/products/mutti-tomato-chilli-arrabbiata-pasta-sauce-no-added-sugar/502155011"
+      package_size_g: 400
+      package_price_gbp: 3.15
+      quantity_used_g: 400
+      nutrition_per_100g:
+        calories_kcal: 58
+        protein_g: 1.4
+        fat_g: 3.0
+        carbs_g: 6.2
+  total_cost_gbp: 16.35
+  cost_per_serving_gbp: 3.27
+  total_nutrition_per_batch:
+    calories_kcal: 4413
+    protein_g: 209.3
+    fat_g: 70.3
+    carbs_g: 363.4
+  nutrition_per_serving:
+    calories_kcal: 882.6
+    protein_g: 41.86
+    fat_g: 14.06
+    carbs_g: 72.68
+  instructions:
+    - Boil salted water in a large saucepan.
+    - Cook pasta according to packet instructions; drain and reserve.
+    - Dice chicken thighs into bite-size pieces; season lightly with salt/pepper.
+    - In a separate pan, sear chicken until golden and cooked through.
+    - Halve cherry tomatoes; add to pan for final 2 minutes of chicken cooking.
+    - Stir in Mutti Arrabbiata sauce; simmer for 3–4 minutes.
+    - Combine pasta with sauce/chicken/tomatoes; mix well.
+    - Portion into 5 equal containers; cool before refrigeration/freezing.
+  storage:
+    fridge_days: 3
+    freezer_days: 90
+    reheating: "Microwave 3–4 mins from chilled; 5–6 mins from frozen (stir halfway)."
